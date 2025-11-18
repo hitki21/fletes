@@ -1,0 +1,586 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Estadistica Interactiva</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header>
+        <h1>Estadistica Interactiva</h1>
+        <nav>
+            <ul>
+                        <li><a href="#home">Inicio</a></li>
+
+                <li><a href="#mod-variabilidad">Medidas de variabilidad</a></li>
+                        <li><a href="#mod-frecuencias">Distribucion de frecuencias</a></li>
+                                <li><a href="#mod-posicion">Medidas de posicion</a></li>
+                                        <li><a href="#mod-prob1">Probabilidad y conteo</a></li>
+                                                <li><a href="#mod-prob2">Probabilidad condicional y Bayes</a></li>
+                                                        <li><a href="#mod-va-discreta">Variables aleatorias y distribucion binomial</a></li>
+                                                        <li><a href="#mod-discretas2">Distribuciones discretas II</a></li>
+
+
+
+
+
+
+                <!-- Luego aqui agregamos mas temas -->
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+            <main>
+        <!-- HOME / PORTADA -->
+        <section id="home" class="hero">
+    <div class="hero-contenido">
+        <p class="hero-badge">Proyecto final de estadistica</p>
+
+        <h2>Estadistica interactiva</h2>
+
+        <p class="hero-nombre">Bryan Samuel Salazar Alvarado</p>
+        <p class="hero-carne">Carne: 7590-24-20538</p>
+        <p class="hero-subtitulo">Proyecto final</p>
+
+        <p class="hero-texto">
+            Herramienta interactiva para el calculo de medidas de dispersion, posicion,
+            probabilidades y distribuciones discretas. Ingresa tus datos y obtén los
+            resultados en tiempo real.
+        </p>
+
+        <div class="hero-botones">
+            <a href="#mod-variabilidad" class="btn-primario">Entrar al sistema</a>
+            <a href="#mod-prob1" class="btn-secundario">Ir a modulos de probabilidad</a>
+        </div>
+    </div>
+
+    <div class="hero-resumen">
+        <div class="hero-card-mini">
+            <h3>Resumen del proyecto</h3>
+            <p>Sistema web desarrollado con HTML, CSS y JavaScript.</p>
+            <p class="hero-dato"><span>7+</span> modulos interactivos</p>
+        </div>
+    </div>
+</section>
+
+
+
+
+        <!-- AQUI YA VENIAN TUS DEMAS SECCIONES -->
+        <!-- MODULO: MEDIDAS DE VARIABILIDAD -->            ...
+
+        <!-- MODULO: MEDIDAS DE VARIABILIDAD -->
+        <section id="mod-variabilidad" class="card">
+                    <!-- MODULO: DISTRIBUCION DE FRECUENCIAS (DATOS AGRUPADOS) -->
+        <section id="mod-frecuencias" class="card">
+                    <!-- MODULO: MEDIDAS DE POSICION -->
+        <section id="mod-posicion" class="card">
+                    <!-- MODULO: PROBABILIDAD 1, PERMUTACIONES Y COMBINACIONES -->
+        <section id="mod-prob1" class="card">
+                    <!-- MODULO: PROBABILIDAD CONDICIONAL E INDEPENDENCIA + BAYES -->
+        <section id="mod-prob2" class="card">
+                    <!-- MODULO: VARIABLE ALEATORIA DISCRETA Y BINOMIAL -->
+        <section id="mod-va-discreta" class="card">
+                    <!-- MODULO: DISTRIBUCIONES DISCRETAS II -->
+        <section id="mod-discretas2" class="card">
+            <h2>Distribuciones discretas II</h2>
+
+            <!-- Multinomial -->
+            <div class="formulario">
+                <h3 style="margin-bottom:0.5rem;">Distribucion Multinomial</h3>
+                <p class="descripcion" style="margin-bottom:0.5rem;">
+                    Ingresa las probabilidades (p1,...,pk) y los conteos (x1,...,xk).
+                    Las probabilidades deben sumar 1. El total de ensayos es n = sum x_i.
+                </p>
+
+                <div class="opciones" style="margin-bottom:0.5rem;">
+                    <label>
+                        Probabilidades p_i:
+                        <input type="text" id="multi-probs"
+                               placeholder="Ej: 0.2,0.5,0.3"
+                               style="width:16rem; padding:0.2rem 0.3rem;">
+                    </label>
+                    <label>
+                        Conteos x_i:
+                        <input type="text" id="multi-xs"
+                               placeholder="Ej: 2,5,3"
+                               style="width:12rem; padding:0.2rem 0.3rem;">
+                    </label>
+                </div>
+
+                <button id="btn-calcular-multi">Calcular multinomial</button>
+                <p id="error-multi" class="mensaje-error"></p>
+            </div>
+
+            <div class="resultados">
+                <div id="salida-multi" class="salida" style="margin-bottom:1rem;"></div>
+            </div>
+
+            <!-- Hipergeometrica -->
+            <div class="formulario">
+                <h3 style="margin-bottom:0.5rem;">Distribucion Hipergeometrica</h3>
+                <p class="descripcion" style="margin-bottom:0.5rem;">
+                    N: tamano poblacion, K: exitos en la poblacion, n: tamano de la muestra,
+                    x: exitos observados en la muestra.
+                </p>
+
+                <div class="opciones" style="margin-bottom:0.5rem;">
+                    <label>N: <input type="number" id="hip-N" min="1" style="width:6rem;"></label>
+                    <label>K: <input type="number" id="hip-K" min="0" style="width:6rem;"></label>
+                    <label>n: <input type="number" id="hip-n" min="0" style="width:6rem;"></label>
+                    <label>x: <input type="number" id="hip-x" min="0" style="width:6rem;"></label>
+                </div>
+
+                <button id="btn-calcular-hip">Calcular hipergeometrica</button>
+                <p id="error-hip" class="mensaje-error"></p>
+            </div>
+
+            <div class="resultados">
+                <div id="salida-hip" class="salida" style="margin-bottom:1rem;"></div>
+            </div>
+
+            <!-- Binomial negativa -->
+            <div class="formulario">
+                <h3 style="margin-bottom:0.5rem;">Distribucion Binomial negativa</h3>
+                <p class="descripcion" style="margin-bottom:0.5rem;">
+                    r: numero de exitos, p: probabilidad de exito, x: ensayo en el que ocurre el exito numero r.
+                </p>
+
+                <div class="opciones" style="margin-bottom:0.5rem;">
+                    <label>r: <input type="number" id="nb-r" min="1" style="width:6rem;"></label>
+                    <label>p: <input type="number" id="nb-p" step="0.0001" min="0" max="1" style="width:6rem;"></label>
+                    <label>x: <input type="number" id="nb-x" min="1" style="width:6rem;"></label>
+                </div>
+
+                <button id="btn-calcular-nb">Calcular binomial negativa</button>
+                <p id="error-nb" class="mensaje-error"></p>
+            </div>
+
+            <div class="resultados">
+                <div id="salida-nb" class="salida" style="margin-bottom:1rem;"></div>
+            </div>
+
+            <!-- Geometrica -->
+            <div class="formulario">
+                <h3 style="margin-bottom:0.5rem;">Distribucion Geometrica</h3>
+                <p class="descripcion" style="margin-bottom:0.5rem;">
+                    p: probabilidad de exito, x: ensayo en el que ocurre el primer exito.
+                </p>
+
+                <div class="opciones" style="margin-bottom:0.5rem;">
+                    <label>p: <input type="number" id="geo-p" step="0.0001" min="0" max="1" style="width:6rem;"></label>
+                    <label>x: <input type="number" id="geo-x" min="1" style="width:6rem;"></label>
+                </div>
+
+                <button id="btn-calcular-geo">Calcular geometrica</button>
+                <p id="error-geo" class="mensaje-error"></p>
+            </div>
+
+            <div class="resultados">
+                <div id="salida-geo" class="salida"></div>
+            </div>
+
+            <details class="teoria">
+                <summary>Ver explicacion teorica breve</summary>
+                <p><strong>Multinomial:</strong> generaliza la binomial a k categorias:
+                    P(X1=x1,...,Xk=xk) = n!/(x1!...xk!) * ∏ p_i^{x_i}.</p>
+                <p><strong>Hipergeometrica:</strong> muestreo sin reemplazo:
+                    P(X=x) = C(K,x) C(N-K,n-x) / C(N,n).</p>
+                <p><strong>Binomial negativa:</strong> numero de ensayo en que ocurre el exito r:
+                    P(X=x) = C(x-1,r-1) p^r (1-p)^{x-r}.</p>
+                <p><strong>Geometrica:</strong> numero de ensayo del primer exito:
+                    P(X=x) = (1-p)^{x-1} p.</p>
+            </details>
+        </section>
+
+            <h2>Variables aleatorias discretas y distribucion binomial</h2>
+
+            <!-- Variable discreta general -->
+            <div class="formulario">
+                <h3 style="margin-bottom:0.5rem;">Variable aleatoria discreta general</h3>
+                <p class="descripcion" style="margin-bottom:0.5rem;">
+                    Ingresa los valores posibles de X y sus probabilidades p(x). Las probabilidades deben sumar 1.
+                </p>
+
+                <div class="opciones" style="margin-bottom:0.5rem;">
+                    <label for="va-valores">
+                        Valores de X:
+                        <input type="text" id="va-valores"
+                               placeholder="Ej: 0,1,2,3"
+                               style="width:14rem; padding:0.2rem 0.3rem;">
+                    </label>
+                    <label for="va-probs">
+                        Probabilidades p(x):
+                        <input type="text" id="va-probs"
+                               placeholder="Ej: 0.1,0.3,0.4,0.2"
+                               style="width:16rem; padding:0.2rem 0.3rem;">
+                    </label>
+                </div>
+
+                <button id="btn-calcular-va">Calcular E(X) y Var(X)</button>
+                <p id="error-va" class="mensaje-error"></p>
+            </div>
+
+            <div class="resultados">
+                <div id="salida-va" class="salida" style="margin-bottom:1rem;"></div>
+            </div>
+
+            <!-- Distribucion binomial -->
+            <div class="formulario">
+                <h3 style="margin-bottom:0.5rem;">Distribucion Binomial</h3>
+                <p class="descripcion" style="margin-bottom:0.5rem;">
+                    Ingresa el numero de ensayos n, la probabilidad de exito p y el numero de exitos x.
+                </p>
+
+                <div class="opciones" style="margin-bottom:0.5rem;">
+                    <label>
+                        n:
+                        <input type="number" id="bin-n" min="0"
+                               style="width:6rem; padding:0.2rem 0.3rem;">
+                    </label>
+                    <label>
+                        p:
+                        <input type="number" id="bin-p" step="0.0001" min="0" max="1"
+                               style="width:6rem; padding:0.2rem 0.3rem;">
+                    </label>
+                    <label>
+                        x:
+                        <input type="number" id="bin-x" min="0"
+                               style="width:6rem; padding:0.2rem 0.3rem;">
+                    </label>
+                </div>
+
+                <button id="btn-calcular-bin">Calcular binomial</button>
+                <p id="error-bin" class="mensaje-error"></p>
+            </div>
+
+            <div class="resultados">
+                <div id="salida-bin" class="salida"></div>
+            </div>
+
+            <details class="teoria">
+                <summary>Ver explicacion teorica breve</summary>
+                <p><strong>Variable aleatoria discreta:</strong> toma valores aislados x con probabilidades p(x) tales que sum p(x) = 1.</p>
+                <p><strong>Esperanza:</strong> E(X) = sum x p(x); <strong>Varianza:</strong> Var(X) = E(X^2) - [E(X)]^2.</p>
+                <p><strong>Distribucion binomial:</strong> X ~ Bin(n, p) modela el numero de exitos en n ensayos independientes con probabilidad de exito p.</p>
+                <p>P(X = x) = C(n, x) p^x (1 - p)^(n - x), E(X) = np, Var(X) = np(1 - p).</p>
+            </details>
+        </section>
+
+            <h2>Probabilidad condicional, eventos independientes y Teorema de Bayes</h2>
+
+            <!-- Bloque probabilidad condicional -->
+            <div class="formulario">
+                <h3 style="margin-bottom:0.5rem;">Probabilidad condicional e independencia</h3>
+
+                <p class="descripcion" style="margin-bottom:0.5rem;">
+                    Ingresa las probabilidades P(A), P(B) y P(A ∩ B). Valores entre 0 y 1.
+                </p>
+
+                <div class="opciones" style="margin-bottom:0.5rem;">
+                    <label>
+                        P(A):
+                        <input type="number" id="p-a" step="0.0001" min="0" max="1"
+                               style="width:6rem; padding:0.1rem 0.2rem;">
+                    </label>
+                    <label>
+                        P(B):
+                        <input type="number" id="p-b" step="0.0001" min="0" max="1"
+                               style="width:6rem; padding:0.1rem 0.2rem;">
+                    </label>
+                    <label>
+                        P(A ∩ B):
+                        <input type="number" id="p-aib" step="0.0001" min="0" max="1"
+                               style="width:6rem; padding:0.1rem 0.2rem;">
+                    </label>
+                </div>
+
+                <button id="btn-calcular-cond">Calcular probabilidad condicional</button>
+                <p id="error-cond" class="mensaje-error"></p>
+            </div>
+
+            <div class="resultados">
+                <div id="salida-cond" class="salida" style="margin-bottom:1rem;"></div>
+            </div>
+
+            <!-- Bloque Teorema de Bayes -->
+            <div class="formulario">
+                <h3 style="margin-bottom:0.5rem;">Teorema de Bayes (hasta 3 causas)</h3>
+
+                <p class="descripcion" style="margin-bottom:0.5rem;">
+                    Ingresa probabilidades a priori P(Ai) y condicionales P(B | Ai). Las P(Ai) deben sumar 1.
+                </p>
+
+                <table class="tabla-frecuencias" style="margin-top:0;">
+                    <thead>
+                        <tr>
+                            <th>Evento Ai</th>
+                            <th>P(Ai)</th>
+                            <th>P(B | Ai)</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>A1</td>
+                            <td><input type="number" id="p-a1" step="0.0001" min="0" max="1"
+                                       style="width:6rem; padding:0.1rem 0.2rem;"></td>
+                            <td><input type="number" id="p-b-a1" step="0.0001" min="0" max="1"
+                                       style="width:6rem; padding:0.1rem 0.2rem;"></td>
+                        </tr>
+                        <tr>
+                            <td>A2</td>
+                            <td><input type="number" id="p-a2" step="0.0001" min="0" max="1"
+                                       style="width:6rem; padding:0.1rem 0.2rem;"></td>
+                            <td><input type="number" id="p-b-a2" step="0.0001" min="0" max="1"
+                                       style="width:6rem; padding:0.1rem 0.2rem;"></td>
+                        </tr>
+                        <tr>
+                            <td>A3</td>
+                            <td><input type="number" id="p-a3" step="0.0001" min="0" max="1"
+                                       style="width:6rem; padding:0.1rem 0.2rem;"></td>
+                            <td><input type="number" id="p-b-a3" step="0.0001" min="0" max="1"
+                                       style="width:6rem; padding:0.1rem 0.2rem;"></td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <button id="btn-calcular-bayes" style="margin-top:0.5rem;">
+                    Calcular P(Ai | B)
+                </button>
+                <p id="error-bayes" class="mensaje-error"></p>
+            </div>
+
+            <div class="resultados">
+                <div id="salida-bayes" class="salida"></div>
+            </div>
+
+            <details class="teoria">
+                <summary>Ver explicacion teorica breve</summary>
+                <p><strong>Probabilidad condicional:</strong> P(A | B) = P(A ∩ B) / P(B), P(B | A) = P(A ∩ B) / P(A).</p>
+                <p><strong>Eventos independientes:</strong> A y B son independientes si P(A ∩ B) = P(A) P(B).</p>
+                <p><strong>Teorema de Bayes:</strong> P(Ai | B) = [P(B | Ai) P(Ai)] / P(B), donde
+                    P(B) = sumatoria P(B | Aj) P(Aj).</p>
+            </details>
+        </section>
+
+            <h2>Probabilidad y conteo (permutaciones y combinaciones)</h2>
+
+            <p class="descripcion">
+                En este modulo puedes calcular permutaciones, combinaciones y una probabilidad basica
+                a partir de casos favorables y posibles.
+            </p>
+
+            <!-- Bloque conteo -->
+            <div class="formulario">
+                <h3 style="margin-bottom:0.5rem;">Conteo: permutaciones y combinaciones</h3>
+
+                <div class="opciones" style="margin-bottom:0.5rem;">
+                    <label for="n-conteo">
+                        n:
+                        <input type="number" id="n-conteo" min="0" style="width:5rem; padding:0.1rem 0.2rem;">
+                    </label>
+                    <label for="r-conteo">
+                        r:
+                        <input type="number" id="r-conteo" min="0" style="width:5rem; padding:0.1rem 0.2rem;">
+                    </label>
+
+                    <label for="tipo-conteo">
+                        Tipo:
+                        <select id="tipo-conteo">
+                            <option value="fact">Permutaciones de n elementos (n!)</option>
+                            <option value="perm">Permutaciones P(n,r)</option>
+                            <option value="comb">Combinaciones C(n,r)</option>
+                            <option value="combRep">Combinaciones con repeticion C(n+r-1,r)</option>
+                        </select>
+                    </label>
+                </div>
+
+                <button id="btn-calcular-conteo">Calcular conteo</button>
+                <p id="error-conteo" class="mensaje-error"></p>
+            </div>
+
+            <div class="resultados">
+                <div id="salida-conteo" class="salida" style="margin-bottom:1rem;"></div>
+            </div>
+
+            <!-- Bloque probabilidad simple -->
+            <div class="formulario">
+                <h3 style="margin-bottom:0.5rem;">Probabilidad basica</h3>
+
+                <div class="opciones" style="margin-bottom:0.5rem;">
+                    <label for="fav-prob">
+                        Casos favorables:
+                        <input type="number" id="fav-prob" min="0" style="width:6rem; padding:0.1rem 0.2rem;">
+                    </label>
+                    <label for="tot-prob">
+                        Casos posibles:
+                        <input type="number" id="tot-prob" min="1" style="width:6rem; padding:0.1rem 0.2rem;">
+                    </label>
+                </div>
+
+                <button id="btn-calcular-prob">Calcular probabilidad</button>
+                <p id="error-prob" class="mensaje-error"></p>
+            </div>
+
+            <div class="resultados">
+                <div id="salida-prob" class="salida"></div>
+            </div>
+
+            <details class="teoria">
+                <summary>Ver explicacion teorica breve</summary>
+                <p><strong>Permutaciones n!:</strong> ordenamientos de todos los elementos.</p>
+                <p><strong>P(n,r):</strong> ordenamientos de r elementos tomados de n (sin repeticion).</p>
+                <p><strong>C(n,r):</strong> combinaciones de r elementos tomados de n (sin repeticion, sin orden).</p>
+                <p><strong>Combinaciones con repeticion:</strong> C(n+r-1, r).</p>
+                <p><strong>Probabilidad:</strong> P(A) = casos favorables / casos posibles, si todos son equiprobables.</p>
+            </details>
+        </section>
+
+
+            <h2>Medidas de posicion</h2>
+
+            <p class="descripcion">
+                En este modulo puedes calcular cuartiles, deciles y percentiles
+                para un conjunto de datos no agrupados.
+            </p>
+
+            <div class="formulario">
+                <label for="datos-posicion">
+                    Ingresa los datos separados por coma o espacio:
+                </label>
+                <textarea id="datos-posicion" rows="4"
+                          placeholder="Ejemplo: 10, 12, 13, 15, 18, 20, 22, 25"></textarea>
+
+                <div class="opciones" style="margin-top:0.5rem;">
+                    <label for="tipo-posicion">Tipo:</label>
+                    <select id="tipo-posicion">
+                        <option value="Q">Cuartil (Qk)</option>
+                        <option value="D">Decil (Dk)</option>
+                        <option value="P">Percentil (Pk)</option>
+                    </select>
+
+                    <label for="k-posicion">
+                        k:
+                        <input type="number" id="k-posicion" min="1" max="100"
+                               style="width:4rem; padding:0.1rem 0.2rem;" value="1">
+                    </label>
+                </div>
+
+                <button id="btn-calcular-posicion">Calcular medida de posicion</button>
+                <p id="error-posicion" class="mensaje-error"></p>
+            </div>
+
+            <div class="resultados">
+                <h3>Resultados</h3>
+                <div id="salida-posicion" class="salida"></div>
+            </div>
+
+            <details class="teoria">
+                <summary>Ver explicacion teorica breve</summary>
+                <p><strong>Cuartiles (Qk):</strong> dividen la distribucion en 4 partes iguales
+                    (Q1, Q2, Q3).</p>
+                <p><strong>Deciles (Dk):</strong> dividen la distribucion en 10 partes iguales
+                    (D1, ..., D9).</p>
+                <p><strong>Percentiles (Pk):</strong> dividen la distribucion en 100 partes iguales
+                    (P1, ..., P99).</p>
+                <p>Aqui se usa la posicion L = k*(n+1)/m (m = 4, 10 o 100) y se interpola si L no es entero.</p>
+            </details>
+        </section>
+
+            <h2>Distribucion de frecuencias (datos agrupados)</h2>
+
+            <p class="descripcion">
+                En este modulo puedes construir una tabla de frecuencias con datos agrupados:
+                clases, frecuencias absolutas, relativas y acumuladas.
+            </p>
+
+            <div class="formulario">
+                <label for="datos-frecuencias">
+                    Ingresa los datos separados por coma o espacio:
+                </label>
+                <textarea id="datos-frecuencias" rows="4"
+                          placeholder="Ejemplo: 10, 12, 13, 15, 18, 20, 22, 25"></textarea>
+
+                <p style="margin-top:0.5rem; font-size:0.9rem;">Metodo para el numero de clases (k):</p>
+                <div class="opciones">
+                    <label>
+                        <input type="radio" name="modo-k" id="modo-sturges" checked>
+                        Regla de Sturges (automatico)
+                    </label>
+                    <label>
+                        <input type="radio" name="modo-k" id="modo-manual">
+                        Clases manuales:
+                        <input type="number" id="clases-manual" min="1" style="width:4rem; padding:0.1rem 0.2rem;">
+                    </label>
+                </div>
+
+                <button id="btn-calcular-frecuencias">Generar tabla</button>
+                <p id="error-frecuencias" class="mensaje-error"></p>
+            </div>
+
+            <div class="resultados">
+                <h3>Resultados</h3>
+                <div id="salida-frecuencias" class="salida"></div>
+            </div>
+
+            <details class="teoria">
+                <summary>Ver explicacion teorica breve</summary>
+                <p><strong>Distribucion de frecuencias:</strong> resume los datos en intervalos de clase y
+                    muestra cuantas observaciones caen en cada intervalo.</p>
+                <p><strong>Regla de Sturges:</strong> k ≈ 1 + 3.322 * log10(n), donde k es el numero de clases y n el tamano de la muestra.</p>
+                <p><strong>Amplitud de clase (h):</strong> h ≈ rango / k.</p>
+            </details>
+        </section>
+
+            <h2>Medidas de variabilidad</h2>
+
+            <p class="descripcion">
+                En este modulo puedes calcular medidas de dispersion para un conjunto de datos:
+                rango, varianza, desviacion estandar y coeficiente de variacion.
+            </p>
+
+            <div class="formulario">
+                <label for="datos-variabilidad">
+                    Ingresa los datos separados por coma o espacio:
+                </label>
+                <textarea id="datos-variabilidad" rows="4"
+                          placeholder="Ejemplo: 10, 12, 13, 15, 18"></textarea>
+
+                <div class="opciones">
+                    <label><input type="checkbox" id="chk-media" checked> Media</label>
+                    <label><input type="checkbox" id="chk-rango" checked> Rango</label>
+                    <label><input type="checkbox" id="chk-var-muestral" checked> Varianza muestral</label>
+                    <label><input type="checkbox" id="chk-desv-muestral" checked> Desviacion estandar muestral</label>
+                    <label><input type="checkbox" id="chk-cv" checked> Coeficiente de variacion</label>
+                </div>
+
+                <button id="btn-calcular-variabilidad">Calcular</button>
+                <p id="error-variabilidad" class="mensaje-error"></p>
+            </div>
+
+            <div class="resultados">
+                <h3>Resultados</h3>
+                <div id="salida-variabilidad" class="salida"></div>
+            </div>
+
+            <details class="teoria">
+                <summary>Ver explicacion teorica breve</summary>
+                <p><strong>Rango (R):</strong> diferencia entre el valor maximo y el minimo.</p>
+                <p><strong>Varianza muestral (s^2):</strong> mide la dispersion de los datos respecto a la media,
+                    se calcula con denominador (n - 1).</p>
+                <p><strong>Desviacion estandar muestral (s):</strong> raiz cuadrada de la varianza muestral.</p>
+                <p><strong>Coeficiente de variacion (CV):</strong> s / media, expresa la dispersion en forma relativa.</p>
+            </details>
+        </section>
+
+        <!-- Aqui mas adelante agregamos los otros modulos: distribucion de frecuencias, probabilidad, etc. -->
+    </main>
+
+    <footer>
+        <p>Proyecto de estadistica interactiva - Jos</p>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

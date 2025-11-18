@@ -1,0 +1,292 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+body {
+    background: #0f172a;
+    color: #e5e7eb;
+    line-height: 1.5;
+}
+
+header {
+    background: #020617;
+    border-bottom: 1px solid #1f2937;
+    padding: 1rem 2rem;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+header h1 {
+    font-size: 1.6rem;
+    margin-bottom: 0.5rem;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 1rem;
+}
+
+nav a {
+    color: #93c5fd;
+    text-decoration: none;
+    font-size: 0.95rem;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+main {
+    padding: 2rem;
+    max-width: 960px;
+    margin: 0 auto;
+}
+
+.card {
+    background: #020617;
+    border-radius: 0.75rem;
+    border: 1px solid #1e293b;
+    padding: 1.5rem;
+    margin-bottom: 1.5rem;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.35);
+}
+
+.card h2 {
+    font-size: 1.4rem;
+    margin-bottom: 0.75rem;
+}
+
+.descripcion {
+    margin-bottom: 1rem;
+    color: #cbd5f5;
+    font-size: 0.95rem;
+}
+
+.formulario {
+    margin-bottom: 1rem;
+}
+
+label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-size: 0.9rem;
+}
+
+textarea {
+    width: 100%;
+    padding: 0.5rem;
+    border-radius: 0.5rem;
+    border: 1px solid #334155;
+    background: #020617;
+    color: #e5e7eb;
+    resize: vertical;
+    margin-bottom: 0.75rem;
+}
+
+textarea:focus {
+    outline: none;
+    border-color: #3b82f6;
+}
+
+.opciones {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    margin-bottom: 0.75rem;
+    font-size: 0.85rem;
+}
+
+.opciones label {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.25rem;
+}
+
+button {
+    background: #3b82f6;
+    color: white;
+    border: none;
+    padding: 0.5rem 1.2rem;
+    border-radius: 999px;
+    cursor: pointer;
+    font-size: 0.95rem;
+    font-weight: 500;
+}
+
+button:hover {
+    background: #2563eb;
+}
+
+.mensaje-error {
+    margin-top: 0.5rem;
+    font-size: 0.85rem;
+    color: #fca5a5;
+}
+
+.resultados h3 {
+    margin-bottom: 0.5rem;
+    font-size: 1rem;
+}
+
+.salida {
+    background: #020617;
+    border-radius: 0.5rem;
+    border: 1px solid #1f2937;
+    padding: 0.75rem;
+    font-size: 0.9rem;
+    min-height: 2rem;
+}
+
+.salida p {
+    margin-bottom: 0.25rem;
+}
+
+.teoria {
+    margin-top: 1rem;
+    font-size: 0.9rem;
+}
+
+.teoria summary {
+    cursor: pointer;
+    color: #93c5fd;
+}
+
+footer {
+    text-align: center;
+    padding: 1rem;
+    font-size: 0.8rem;
+    color: #9ca3af;
+    border-top: 1px solid #1f2937;
+}
+.tabla-frecuencias {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 0.75rem;
+    font-size: 0.85rem;
+}
+
+.tabla-frecuencias th,
+.tabla-frecuencias td {
+    border: 1px solid #1f2937;
+    padding: 0.35rem 0.5rem;
+    text-align: center;
+}
+
+.tabla-frecuencias thead {
+    background: #111827;
+}
+
+.tabla-frecuencias tbody tr:nth-child(even) {
+    background: #020617;
+}
+.hero {
+    display: grid;
+    grid-template-columns: minmax(0, 2fr) minmax(0, 1.3fr);
+    gap: 2rem;
+    margin-bottom: 2rem;
+    padding: 2.5rem 2rem;
+    background: radial-gradient(circle at top left, #1d4ed8 0, #020617 45%, #0b1120 100%);
+    border-radius: 1rem;
+    border: 1px solid #1f2937;
+    box-shadow: 0 20px 45px rgba(0, 0, 0, 0.55);
+    min-height: calc(100vh - 80px); /* casi pantalla completa debajo del header */
+    align-items: center;             /* centra verticalmente el contenido */
+}
+
+.hero-contenido h2 {
+    font-size: 2.2rem;
+    margin-bottom: 0.5rem;
+}
+
+.hero-badge {
+    display: inline-block;
+    padding: 0.15rem 0.75rem;
+    border-radius: 999px;
+    border: 1px solid rgba(191, 219, 254, 0.6);
+    font-size: 0.75rem;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: #bfdbfe;
+    margin-bottom: 0.75rem;
+    background: rgba(15, 23, 42, 0.6);
+}
+
+.hero-nombre {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #e5e7eb;
+}
+
+.hero-carne,
+.hero-subtitulo {
+    font-size: 0.95rem;
+    color: #cbd5f5;
+}
+
+.hero-subtitulo {
+    margin-bottom: 0.9rem;
+}
+
+.hero-texto {
+    font-size: 0.95rem;
+    color: #e5e7eb;
+    max-width: 36rem;
+    margin-bottom: 1.1rem;
+}
+
+.hero-botones {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    margin-bottom: 0.75rem;
+}
+
+/* botones ya los tenias: btn-primario / btn-secundario */
+
+.hero-resumen {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero-card-mini {
+    background: rgba(15, 23, 42, 0.85);
+    border-radius: 0.9rem;
+    border: 1px solid #1f2937;
+    padding: 1rem 1.2rem;
+    max-width: 260px;
+    font-size: 0.85rem;
+}
+
+.hero-card-mini h3 {
+    font-size: 1rem;
+    margin-bottom: 0.5rem;
+}
+
+.hero-card-mini p {
+    margin-bottom: 0.35rem;
+    color: #e5e7eb;
+}
+
+.hero-dato span {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #93c5fd;
+}
+
+/* Responsive */
+@media (max-width: 800px) {
+    .hero {
+        grid-template-columns: 1fr;
+        padding: 2rem 1.2rem;
+    }
+    .hero-resumen {
+        justify-content: flex-start;
+        margin-top: 1rem;
+    }
+}
